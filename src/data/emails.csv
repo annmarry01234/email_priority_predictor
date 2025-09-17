@@ -1,0 +1,121 @@
+id,subject,body,label
+1,Meeting Reminder,Body text for Meeting Reminder.,High
+2,Project Deadline Extended,Body text for Project Deadline Extended.,High
+3,Performance Review,Body text for Performance Review.,High
+4,Important Security Alert,Body text for Important Security Alert.,High
+5,Doctor Appointment,Body text for Doctor Appointment.,High
+6,Client Presentation,Body text for Client Presentation.,High
+7,Board Meeting,Body text for Board Meeting.,High
+8,Contract Renewal,Body text for Contract Renewal.,High
+9,Tax Filing Reminder,Body text for Tax Filing Reminder.,High
+10,Urgent Bug Fix,Body text for Urgent Bug Fix.,High
+11,Annual General Meeting,Body text for Annual General Meeting.,High
+12,Quarterly Results,Body text for Quarterly Results.,High
+13,System Outage,Body text for System Outage.,High
+14,Legal Notice,Body text for Legal Notice.,High
+15,Medical Test Report,Body text for Medical Test Report.,High
+16,Deadline Approaching,Body text for Deadline Approaching.,High
+17,Strategy Session,Body text for Strategy Session.,High
+18,Budget Review,Body text for Budget Review.,High
+19,Security Breach Detected,Body text for Security Breach Detected.,High
+20,Critical Patch Update,Body text for Critical Patch Update.,High
+21,Confidential Report,Body text for Confidential Report.,High
+22,Team Evaluation,Body text for Team Evaluation.,High
+23,Job Interview Scheduled,Body text for Job Interview Scheduled.,High
+24,Emergency Meeting,Body text for Emergency Meeting.,High
+25,Regulatory Compliance Alert,Body text for Regulatory Compliance Alert.,High
+26,Project Kickoff,Body text for Project Kickoff.,High
+27,Customer Escalation,Body text for Customer Escalation.,High
+28,System Downtime Notice,Body text for System Downtime Notice.,High
+29,Payment Failure Alert,Body text for Payment Failure Alert.,High
+30,Final Submission Reminder,Body text for Final Submission Reminder.,High
+31,Salary Credited,Body text for Salary Credited.,Medium
+32,Team Lunch,Body text for Team Lunch.,Medium
+33,Project Update,Body text for Project Update.,Medium
+34,Utility Bill Payment,Body text for Utility Bill Payment.,Medium
+35,Travel Itinerary,Body text for Travel Itinerary.,Medium
+36,Weekly Team Sync,Body text for Weekly Team Sync.,Medium
+37,Gym Subscription Renewal,Body text for Gym Subscription Renewal.,Medium
+38,Insurance Premium Due,Body text for Insurance Premium Due.,Medium
+39,Library Book Due,Body text for Library Book Due.,Medium
+40,Doctor Follow-up,Body text for Doctor Follow-up.,Medium
+41,Package Delivery Scheduled,Body text for Package Delivery Scheduled.,Medium
+42,Workshop Invitation,Body text for Workshop Invitation.,Medium
+43,College Fee Reminder,Body text for College Fee Reminder.,Medium
+44,Subscription Renewal,Body text for Subscription Renewal.,Medium
+45,Hotel Booking Confirmed,Body text for Hotel Booking Confirmed.,Medium
+46,Car Service Appointment,Body text for Car Service Appointment.,Medium
+47,Family Event Reminder,Body text for Family Event Reminder.,Medium
+48,Parent Teacher Meeting,Body text for Parent Teacher Meeting.,Medium
+49,Train Ticket Booked,Body text for Train Ticket Booked.,Medium
+50,Exam Schedule Released,Body text for Exam Schedule Released.,Medium
+51,Holiday Announcement,Body text for Holiday Announcement.,Medium
+52,Blood Donation Camp,Body text for Blood Donation Camp.,Medium
+53,System Maintenance,Body text for System Maintenance.,Medium
+54,Vaccination Reminder,Body text for Vaccination Reminder.,Medium
+55,Event RSVP Confirmation,Body text for Event RSVP Confirmation.,Medium
+56,Birthday Reminder,Body text for Birthday Reminder.,Medium
+57,Mobile Bill Payment,Body text for Mobile Bill Payment.,Medium
+58,Software License Expiry,Body text for Software License Expiry.,Medium
+59,Course Registration,Body text for Course Registration.,Medium
+60,Monthly Budget Review,Body text for Monthly Budget Review.,Medium
+61,Special Offer on Shoes,Body text for Special Offer on Shoes.,Low
+62,Discount on Laptops,Body text for Discount on Laptops.,Low
+63,Flash Sale,Body text for Flash Sale.,Low
+64,New Fashion Arrivals,Body text for New Fashion Arrivals.,Low
+65,Weekly Newsletter,Body text for Weekly Newsletter.,Low
+66,Cooking Recipes,Body text for Cooking Recipes.,Low
+67,Travel Blog Update,Body text for Travel Blog Update.,Low
+68,Music Concert Highlights,Body text for Music Concert Highlights.,Low
+69,Movie Recommendations,Body text for Movie Recommendations.,Low
+70,Gaming News,Body text for Gaming News.,Low
+71,Photography Tips,Body text for Photography Tips.,Low
+72,Book Club Suggestions,Body text for Book Club Suggestions.,Low
+73,Fitness Routine,Body text for Fitness Routine.,Low
+74,Gardening Tips,Body text for Gardening Tips.,Low
+75,Technology Digest,Body text for Technology Digest.,Low
+76,Food Festival Invite,Body text for Food Festival Invite.,Low
+77,Online Course Suggestion,Body text for Online Course Suggestion.,Low
+78,Travel Discounts,Body text for Travel Discounts.,Low
+79,Interior Design Trends,Body text for Interior Design Trends.,Low
+80,Daily Horoscope,Body text for Daily Horoscope.,Low
+81,Pet Care Tips,Body text for Pet Care Tips.,Low
+82,DIY Hacks,Body text for DIY Hacks.,Low
+83,Shopping Guide,Body text for Shopping Guide.,Low
+84,Sports Highlights,Body text for Sports Highlights.,Low
+85,Healthy Eating Tips,Body text for Healthy Eating Tips.,Low
+86,Language Learning Tricks,Body text for Language Learning Tricks.,Low
+87,Streaming Recommendations,Body text for Streaming Recommendations.,Low
+88,Career Advice Newsletter,Body text for Career Advice Newsletter.,Low
+89,Top Podcasts,Body text for Top Podcasts.,Low
+90,Home Workout Ideas,Body text for Home Workout Ideas.,Low
+91,Win a Free iPhone,Body text for Win a Free iPhone.,Spam
+92,Claim Your Lottery Prize,Body text for Claim Your Lottery Prize.,Spam
+93,Free Gift Voucher,Body text for Free Gift Voucher.,Spam
+94,Get Rich Quick,Body text for Get Rich Quick.,Spam
+95,You Won’t Believe This,Body text for You Won’t Believe This.,Spam
+96,Work From Home $$$,Body text for Work From Home $$$.,Spam
+97,Congratulations! You’re a Winner,Body text for Congratulations! You’re a Winner.,Spam
+98,Cheap Loans Available,Body text for Cheap Loans Available.,Spam
+99,Weight Loss Miracle,Body text for Weight Loss Miracle.,Spam
+100,Earn Money Fast,Body text for Earn Money Fast.,Spam
+101,Hot Singles Nearby,Body text for Hot Singles Nearby.,Spam
+102,Secret Investment Opportunity,Body text for Secret Investment Opportunity.,Spam
+103,Crypto Giveaway,Body text for Crypto Giveaway.,Spam
+104,Free Trial - No Credit Card,Body text for Free Trial - No Credit Card.,Spam
+105,Limited Time Jackpot,Body text for Limited Time Jackpot.,Spam
+106,Make Thousands Instantly,Body text for Make Thousands Instantly.,Spam
+107,Lose 10kg in 10 Days,Body text for Lose 10kg in 10 Days.,Spam
+108,Double Your Income,Body text for Double Your Income.,Spam
+109,Exclusive Millionaire Offer,Body text for Exclusive Millionaire Offer.,Spam
+110,Risk-Free Investment,Body text for Risk-Free Investment.,Spam
+111,You Are Selected!,Body text for You Are Selected!.,Spam
+112,Click Now To Win,Body text for Click Now To Win.,Spam
+113,No Experience Needed Job,Body text for No Experience Needed Job.,Spam
+114,Get Paid Daily,Body text for Get Paid Daily.,Spam
+115,Unclaimed Funds,Body text for Unclaimed Funds.,Spam
+116,Free Software Download,Body text for Free Software Download.,Spam
+117,Guaranteed Profit Scheme,Body text for Guaranteed Profit Scheme.,Spam
+118,Be Your Own Boss,Body text for Be Your Own Boss.,Spam
+119,Instant Cash Offer,Body text for Instant Cash Offer.,Spam
+120,Exclusive Dating Invitation,Body text for Exclusive Dating Invitation.,Spam
